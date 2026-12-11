@@ -1,0 +1,579 @@
+{
+  "parameters": {
+    "rain": 0.5714285714285714,
+    "dry": 0.9166666666666666,
+    "baseline": 0.8387096774193549
+  },
+  "march": [
+    {
+      "date": "2025-03-01",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 2,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-02",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 4,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-03",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 3,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-04",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 4,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-05",
+      "PRCP": 39.1,
+      "SNOW": 0.0,
+      "delay_count": 5,
+      "rain": 1,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-06",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 6,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-07",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 3,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-08",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 3,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-09",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 1,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-10",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 5,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-11",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 1,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-12",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 3,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-13",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 2,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-14",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 6,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-15",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 2,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-16",
+      "PRCP": 0.3,
+      "SNOW": 0.0,
+      "delay_count": 0,
+      "rain": 0,
+      "delay": 0
+    },
+    {
+      "date": "2025-03-17",
+      "PRCP": 23.9,
+      "SNOW": 0.0,
+      "delay_count": 2,
+      "rain": 1,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-18",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 4,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-19",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 5,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-20",
+      "PRCP": 32.0,
+      "SNOW": 0.0,
+      "delay_count": 4,
+      "rain": 1,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-21",
+      "PRCP": 1.0,
+      "SNOW": 0.0,
+      "delay_count": 1,
+      "rain": 1,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-22",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 4,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-23",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 0,
+      "rain": 0,
+      "delay": 0
+    },
+    {
+      "date": "2025-03-24",
+      "PRCP": 13.2,
+      "SNOW": 0.0,
+      "delay_count": 0,
+      "rain": 1,
+      "delay": 0
+    },
+    {
+      "date": "2025-03-25",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 4,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-26",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 1,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-27",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 3,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-28",
+      "PRCP": 0.8,
+      "SNOW": 0.0,
+      "delay_count": 4,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-29",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 1,
+      "rain": 0,
+      "delay": 1
+    },
+    {
+      "date": "2025-03-30",
+      "PRCP": 1.3,
+      "SNOW": 0.0,
+      "delay_count": 0,
+      "rain": 1,
+      "delay": 0
+    },
+    {
+      "date": "2025-03-31",
+      "PRCP": 18.8,
+      "SNOW": 0.0,
+      "delay_count": 0,
+      "rain": 1,
+      "delay": 0
+    }
+  ],
+  "april": [
+    {
+      "date": "2025-04-01",
+      "PRCP": 2.0,
+      "SNOW": 0.0,
+      "delay_count": 1,
+      "rain": 1,
+      "delay": 1,
+      "weather_prediction": 0.5714285714285714,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-02",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 6,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-03",
+      "PRCP": 1.8,
+      "SNOW": 0.0,
+      "delay_count": 2,
+      "rain": 1,
+      "delay": 1,
+      "weather_prediction": 0.5714285714285714,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-04",
+      "PRCP": 2.5,
+      "SNOW": 0.0,
+      "delay_count": 3,
+      "rain": 1,
+      "delay": 1,
+      "weather_prediction": 0.5714285714285714,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-05",
+      "PRCP": 7.6,
+      "SNOW": 0.0,
+      "delay_count": 2,
+      "rain": 1,
+      "delay": 1,
+      "weather_prediction": 0.5714285714285714,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-06",
+      "PRCP": 11.7,
+      "SNOW": 0.0,
+      "delay_count": 1,
+      "rain": 1,
+      "delay": 1,
+      "weather_prediction": 0.5714285714285714,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-07",
+      "PRCP": 4.1,
+      "SNOW": 0.0,
+      "delay_count": 1,
+      "rain": 1,
+      "delay": 1,
+      "weather_prediction": 0.5714285714285714,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-08",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 4,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-09",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 1,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-10",
+      "PRCP": 0.3,
+      "SNOW": 0.0,
+      "delay_count": 2,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-11",
+      "PRCP": 11.2,
+      "SNOW": 0.0,
+      "delay_count": 4,
+      "rain": 1,
+      "delay": 1,
+      "weather_prediction": 0.5714285714285714,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-12",
+      "PRCP": 13.2,
+      "SNOW": 0.0,
+      "delay_count": 3,
+      "rain": 1,
+      "delay": 1,
+      "weather_prediction": 0.5714285714285714,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-13",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 0,
+      "rain": 0,
+      "delay": 0,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-14",
+      "PRCP": 2.3,
+      "SNOW": 0.0,
+      "delay_count": 0,
+      "rain": 1,
+      "delay": 0,
+      "weather_prediction": 0.5714285714285714,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-15",
+      "PRCP": 0.5,
+      "SNOW": 0.0,
+      "delay_count": 3,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-16",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 3,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-17",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 2,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-18",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 2,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-19",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 1,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-20",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 3,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-21",
+      "PRCP": 0.3,
+      "SNOW": 0.0,
+      "delay_count": 1,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-22",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 2,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-23",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 0,
+      "rain": 0,
+      "delay": 0,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-24",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 2,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-25",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 3,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-26",
+      "PRCP": 14.7,
+      "SNOW": 0.0,
+      "delay_count": 4,
+      "rain": 1,
+      "delay": 1,
+      "weather_prediction": 0.5714285714285714,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-27",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 1,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-28",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 4,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-29",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 2,
+      "rain": 0,
+      "delay": 1,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    },
+    {
+      "date": "2025-04-30",
+      "PRCP": 0.0,
+      "SNOW": 0.0,
+      "delay_count": 0,
+      "rain": 0,
+      "delay": 0,
+      "weather_prediction": 0.9166666666666666,
+      "baseline_prediction": 0.8387096774193549
+    }
+  ],
+  "rawCounts": {
+    "march": {
+      "alerts": 157,
+      "eventIds": 82,
+      "dateEventPairs": 83
+    },
+    "april": {
+      "alerts": 116,
+      "eventIds": 62,
+      "dateEventPairs": 63
+    }
+  },
+  "snippets": {
+    "mta": "        \"$where\": f\"date >= '{start_date}T00:00:00' \"\n                  f\"AND date < '{end_date}T00:00:00' \"\n                  \"AND agency = 'NYCT Subway' \"\n                  \"AND affected = '7' \"\n                  \"AND status_label IN ('delays', 'severe-delays')\",",
+    "weather": "    params = {\n        \"dataset\": \"daily-summaries\",\n        \"stations\": \"USW00014732\",\n        \"startDate\": start_date,\n        \"endDate\": end_date,\n        \"dataTypes\": \"PRCP,SNOW\",\n        \"units\": \"metric\",\n        \"format\": \"csv\"\n    }",
+    "cleaning": "    # 6. Feature Engineering\n\n    # R = 1: Rain\n    # R = 0: No rain under the defined rule\n    merged_df[\"rain\"] = (\n        (merged_df[\"PRCP\"] >= 1.0) &\n        (merged_df[\"SNOW\"] == 0)\n    ).astype(int)\n\n    # D = 1: At least one delay alert\n    # D = 0: No qualifying delay alert\n    merged_df[\"delay\"] = (\n        merged_df[\"delay_count\"] > 0\n    ).astype(int)",
+    "training": "def calculate_mle(data):\n    # Number of observations\n    n = len(data)\n\n    if n == 0:\n        raise ValueError(\"No observations available\")\n\n    # Number of successes\n    k = data.sum()\n\n    # Maximum Likelihood Estimation\n    p = k / n\n\n    return p",
+    "testing": "    # 1. Weather Model Prediction\n    df[\"weather_prediction\"] = np.where(\n        df[\"rain\"] == 1,\n        theta1,\n        theta2\n    )\n\n    # 2. Baseline Model Prediction\n    df[\"baseline_prediction\"] = theta0",
+    "calibration": "def calculate_calibration(df):\n\n    calibration = df.groupby(\"rain\").agg(\n        sample_size=(\"delay\", \"count\"),\n        predicted_probability=(\"weather_prediction\", \"mean\"),\n        observed_frequency=(\"delay\", \"mean\")\n    )\n\n    # Calculate absolute calibration gap\n    calibration[\"calibration_gap\"] = (\n        calibration[\"predicted_probability\"] -\n        calibration[\"observed_frequency\"]\n    ).abs()\n\n    return calibration"
+  }
+}

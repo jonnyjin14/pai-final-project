@@ -1,0 +1,255 @@
+alert_id,event_id,update_number,date,agency,affected,status_label,header,description
+394483,191889,0,2025-03-01T03:34:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions due to a loss of third rail power at Junction Blvd.,
+394487,191889,1,2025-03-01T03:49:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions.,EMS/NYPD is responding to an unauthorized person on the tracks requiring third rail power to be removed at Junction Blvd.
+394494,191889,2,2025-03-01T04:09:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions.,EMS/NYPD responded to an unauthorized person on the tracks and we restored third rail power at Junction Blvd.
+394519,191903,1,2025-03-01T08:37:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while we address a switch problem near Queensboro Plaza.,"Service has resumed between Queensboro Plaza and 74 St-Broadway in both directions.
+
+Planned Work Reminder:
+No 7 between Queensboro Plaza, Queens and 34 St-Hudson Yards, Manhattan
+Until Mar 17, Sat 12:15 AM to Mon 5:00 AM"
+394524,191903,2,2025-03-01T09:33:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we addressed a switch problem near Queensboro Plaza.,"Planned Work Reminder:
+No 7 between Queensboro Plaza, Queens and 34 St-Hudson Yards, Manhattan
+Until Mar 17, Sat 12:15 AM to Mon 5:00 AM"
+394667,191966,0,2025-03-02T01:30:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we remove a train from service at Junction Blvd.,"Planned Work Reminder
+
+There is no 7 service in either direction between Queensboro Plaza and 34 St-Hudson Yards.
+
+In Queens, Flushing-Main St-bound 7 trains are not stopping at 82 St-Jackson Hts, 90 St-Elmhurst Av, 103 St-Corona Plaza, or 111 St."
+394669,191966,1,2025-03-02T01:45:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we removed a train from service at Junction Blvd.,"Planned Work Reminder
+
+There is no 7 service in either direction between Queensboro Plaza and 34 St-Hudson Yards.
+
+In Queens, Flushing-Main St-bound 7 trains are not stopping at 82 St-Jackson Hts, 90 St-Elmhurst Av, 103 St-Corona Plaza, or 111 St."
+394730,191992,0,2025-03-02T10:40:00.000,NYCT Subway,7,delays,Queensboro Plaza-bound 7 trains are delayed while we remove a train with a mechanical problem from service at 74 St-Broadway.,
+394733,191992,1,2025-03-02T10:58:00.000,NYCT Subway,7,delays,Queensboro Plaza-bound 7 trains are running with delays after we removed a train with a mechanical problem from service at 74 St-Broadway.,
+394793,192022,0,2025-03-02T18:55:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are running with delays after we moved a train that had its brakes activated at 61 St-Woodside.,"Planned Work Reminder
+
+There is no 7 service in either direction between 34 St-Hudson Yards and Queensboro Plaza."
+394831,192041,0,2025-03-02T23:33:00.000,NYCT Subway,7,delays,Queensboro Plaza-bound 7 trains are delayed while FDNY investigates a report of a track fire near 61 St-Woodside.,
+394833,192041,1,2025-03-02T23:57:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after FDNY extinguished a track fire near 61 St-Woodside.,
+394900,192084,0,2025-03-03T12:20:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are running with delays after we addressed a mechanical problem on a train at 61 St-Woodside.,
+394980,192126,0,2025-03-03T19:42:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are delayed while NYPD responds to passengers being disruptive at 46 St-Bliss St.,
+394982,192126,1,2025-03-03T19:46:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are running with delays after NYPD responded to passengers being disruptive at 46 St-Bliss St.,
+395005,192144,0,2025-03-03T22:28:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we investigate why a train's brakes activated near Times Sq-42 St.,
+395009,192144,1,2025-03-03T22:39:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we moved a train that had its brakes activated near Times Sq-42 St.,
+395212,192238,0,2025-03-04T17:08:00.000,NYCT Subway,7,delays,Hudson Yards-bound 7 trains are delayed while we remove a train with a mechanical problem from service at 34 St-Hudson Yards.,
+395215,192238,1,2025-03-04T17:20:00.000,NYCT Subway,7,delays,Hudson Yards-bound 7 trains are running with delays after we removed a train with a mechanical problem from service at 34 St-Hudson Yards.,
+395242,192255,0,2025-03-04T19:34:00.000,NYCT Subway,7,delays,34 St-bound 7 trains are delayed while we investigate why a train's brakes activated near Vernon Blvd-Jackson Av.,"The last stop on some Manhattan-bound 7 trains will be Queensboro Plaza.
+Listen for train crew announcements to hear how your train will run.
+
+For service between Queens and Manhattan, consider using E/F/M/N/R/W trains."
+395244,192255,1,2025-03-04T19:44:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we investigate why a train's brakes activated near Vernon Blvd-Jackson Av.,"The last stop on some Manhattan-bound 7 trains will be Queensboro Plaza.
+Listen for train crew announcements to hear how your train will run.
+
+For service between Queens and Manhattan, consider using E/F/M/N/R/W trains."
+395246,192255,2,2025-03-04T19:52:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we moved a train that had its brakes activated near Vernon Blvd-Jackson Av.,"While trains get back on schedule, consider using E/F/M/N/R/W trains for service between Queens and Manhattan."
+395276,192275,0,2025-03-04T22:22:00.000,NYCT Subway,7,delays,Flushing-bound 7 trains are delayed while NYPD responds to an unauthorized person on the tracks near 103 St-Corona Plaza.,
+395277,192276,0,2025-03-04T22:29:00.000,NYCT Subway,7,delays,Flushing-bound 7 trains are delayed while EMS responds to someone in need of medical help on a train at 52 St,
+395278,192276,1,2025-03-04T22:33:00.000,NYCT Subway,7,delays,"7 trains are delayed in both directions.
+Consider using E/F/M/N/R/W or local buses instead.","What's Happening?
+EMS is responding to someone in need of medical help on a train at 52 St.
+NYPD is responding to an unauthorized person on the tracks near 103 St-Corona Plaza."
+395281,192276,2,2025-03-04T22:43:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after multiple incidents on the line.,"What Happened?
+EMS responded to someone in need of medical help on a train at 52 St.
+NYPD responded to a report of an unauthorized person on the tracks near 103 St-Corona Plaza.
+
+While trains get back on schedule, consider using E/F/M/N/R/W or local buses instead."
+395299,192287,0,2025-03-05T00:13:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we investigate why a train's brakes activated near Times Sq-42 St.,
+395301,192287,1,2025-03-05T00:19:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we investigate why a train's brakes activated near Times Sq-42 St.,"The last stop on some 34 St-Hudson Yards-bound 7 trains will be Times Sq-42 St or Hunters Point Av.
+Listen for announcements to hear how your train will run.
+Travel Alternatives:
+For service in Manhattan, take an M14A-SBS or M14D-SBS bus.
+For service to/from Queens, take an E/F/M/N/R or W train. 
+For service between Times Sq-42 St and Grand Central-42 St, take an 42 St Shuttle train."
+395303,192287,2,2025-03-05T00:31:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we moved a train that had its brakes activated near Times Sq-42 St.,34 St-Hudson Yards-bound 7 trains have resumed making scheduled stops.
+395304,192288,0,2025-03-05T00:48:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we remove a train that needs cleaning from service at Grand Central-42 St.,
+395309,192288,1,2025-03-05T00:52:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we remove a train that needs cleaning from service at Grand Central-42 St.,"The last stop on some 34 St-Hudson Yards-bound 7 trains will be Hunters Point Av or Queensboro Plaza.
+Listen for announcements to hear how your train will run.
+Travel Alternatives:
+For service in Manhattan, take an M14A-SBS or M14D-SBS bus.
+For service to/from Queens, take an E/F/M/N/R or W train.
+For service between Times Sq-42 St and Grand Central-42 St, take an 42 St Shuttle train."
+395310,192288,2,2025-03-05T01:09:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we removed a train that needs cleaning from service at Grand Central-42 St.,
+395343,192309,0,2025-03-05T03:51:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while we address a switch problem near 111 St.,
+395477,192378,0,2025-03-05T17:50:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are running with delays after we removed a train with a mechanical problem from service at 74 St-Broadway.,
+395572,192429,0,2025-03-05T23:51:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we investigate why a train's brakes activated at Mets-Willets Point.,
+395578,192429,2,2025-03-06T00:14:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we moved a train that had its brakes activated at Mets-Willets Point.,7 train service has resumed in both directions between Mets-Willets Point and Flushing-Main St.
+395604,192446,0,2025-03-06T02:14:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we address a signal problem near Flushing-Main St.,
+395605,192446,1,2025-03-06T02:17:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we addressed a signal problem near Flushing-Main St.,
+395623,192456,0,2025-03-06T04:49:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while FDNY responds to a track fire near Vernon Blvd-Jackson Av.,
+395624,192456,1,2025-03-06T04:55:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while FDNY responds to a track fire near Vernon Blvd-Jackson Av.,"34 St-Hudson Yards-bound 7 trains will end at Queensboro Plaza or Vernon Blvd-Jackson Av.Flushing-Main St-bound 7 trains will end at Grand Central-42 St.
+
+Listen to announcements to hear how your train will operate."
+395629,192456,2,2025-03-06T05:23:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while FDNY responds to a track fire near Vernon Blvd-Jackson Av.,"34 St-Hudson Yards-bound 7 trains will end at Queensboro Plaza or Vernon Blvd-Jackson Av.Flushing-Main St-bound 7 trains will end at Grand Central-42 St.
+
+Listen to announcements to hear how your train will operate.
+
+Travel Alternatives:
+
+For service between Manhattan and Queens, consider taking E/F/N trains."
+395630,192456,3,2025-03-06T06:05:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while FDNY responds to a track fire near Vernon Blvd-Jackson Av.,"34 St-Hudson Yards-bound 7 trains will end at Queensboro Plaza or Vernon Blvd-Jackson Av.
+
+Flushing-Main St-bound 7 trains have resumed running scheduled service. 
+
+Listen to announcements to hear how your train will operate."
+395631,192456,4,2025-03-06T06:19:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after FDNY responded to a track fire near Vernon Blvd-Jackson Av.,7 trains have resumed running scheduled service in both directions.
+395636,192462,0,2025-03-06T07:03:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we investigate a report of smoke near Grand Central-42 St.,
+395640,192462,2,2025-03-06T07:25:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we investigated a report of smoke near Grand Central-42 St.,34 St-bound 7 trains have resumed service to 34 St-Hudson Yards.
+395746,192515,0,2025-03-06T16:53:00.000,NYCT Subway,7,delays,7 trains are delayed entering/leaving 34 St-Hudson Yards while we perform track maintenance along the line.,
+395755,192515,1,2025-03-06T17:35:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while we perform track maintenance along the line.,
+395803,192547,0,2025-03-06T20:40:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are delayed while NYPD responds to passengers being disruptive at 40 St-Lowery St.,
+395804,192547,1,2025-03-06T20:43:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are running with delays after NYPD responded to passengers being disruptive at 40 St-Lowery St.,
+395958,192623,0,2025-03-07T10:37:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we request NYPD assistance for someone in need on a train at Mets-Willets Point.,
+395959,192623,1,2025-03-07T10:38:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we requested NYPD assistance for someone in need on a train at Mets-Willets Point.,
+395969,192629,0,2025-03-07T11:42:00.000,NYCT Subway,7,delays,Main St-bound 7 trains are ending at Mets-Willets Point while we investigate why a train's brakes activated entering Flushing-Main St.,
+395972,192629,1,2025-03-07T11:55:00.000,NYCT Subway,7,delays,No 7 train service between Mets-Willets Point and Flushing-Main St while we investigate why a train's brakes activated entering Flushing-Main St.,"The last stop on Main St-bound 7 trains will be Mets-Willets Point.
+LIRR is cross-honoring MetroCard holders and OMNY users at no additional cost between 34 St-Penn Station/Grand Central-42 St and Flushing-Main St, including 61 St-Woodside ."
+395974,192629,2,2025-03-07T12:07:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we investigated why a train's brakes activated entering Flushing-Main St.,Main St-bound 7 trains have resumed making regular stops in Queens.
+396002,192647,0,2025-03-07T14:31:00.000,NYCT Subway,7,delays,34 St-Hudson Yards bound 7 trains are delayed while we investigate why a train's brakes activated at Court Sq.,
+396005,192647,1,2025-03-07T14:41:00.000,NYCT Subway,7,delays,34 St-Hudson Yards bound 7 trains are running with delays after we moved a train that had its brakes activated at Court Sq.,
+396191,192715,0,2025-03-08T03:42:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are running with delays after we addressed a door problem on a train at Vernon Blvd-Jackson Av.,
+396209,192727,0,2025-03-08T06:31:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we investigate a report of an unauthorized person on the tracks near Queensboro Plaza.,"Planned Work Reminder:
+No 7 between Queensboro Plaza, Queens and 34 St-Hudson Yards, Manhattan
+Until Mar 17, Sat 12:15 AM to Mon 5:00 AM
+7 runs in Queens between Flushing-Main St and Queensboro Plaza, every 8 minutes days and evenings."
+396210,192727,1,2025-03-08T06:36:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we investigated a report of an unauthorized person on the tracks near Queensboro Plaza.,"Planned Work Reminder:
+No 7 between Queensboro Plaza, Queens and 34 St-Hudson Yards, Manhattan
+Until Mar 17, Sat 12:15 AM to Mon 5:00 AM
+7 runs in Queens between Flushing-Main St and Queensboro Plaza, every 8 minutes days and evenings."
+396227,192734,0,2025-03-08T10:08:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we request EMS assistance for a person in need at 33 St-Rawson St.,"Planned Work Reminder: 
+No 7 between Queensboro Plaza, Queens and 34 St-Hudson Yards, Manhattan
+Until Mar 17, Sat 12:15 AM to Mon 5:00 AM
+7 runs in Queens between Flushing-Main St and Queensboro Plaza, every 8 minutes days and evenings."
+396229,192734,1,2025-03-08T10:20:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we requested EMS assistance for a person in need at 33 St-Rawson St.,"Planned Work Reminder:
+No 7 between Queensboro Plaza, Queens and 34 St-Hudson Yards, Manhattan
+Until Mar 17, Sat 12:15 AM to Mon 5:00 AM
+7 runs in Queens between Flushing-Main St and Queensboro Plaza, every 8 minutes days and evenings."
+396378,192802,0,2025-03-09T05:16:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after EMS/NYPD responded to a person in need on a train at Flushing-Main St.,
+396538,192874,0,2025-03-10T02:56:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we request EMS for someone in need at 33 St-Rawson St.,"Planned Work Reminder: No 7 between Queensboro Plaza, Queens and 34 St-Hudson Yards, Manhattan."
+396539,192874,1,2025-03-10T03:05:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after EMS responded to someone in need on a train at 33 St-Rawson St.,
+396561,192887,0,2025-03-10T09:53:00.000,NYCT Subway,7,delays,7 trains are running at slower speeds in both directions while we conduct track maintenance near Times Sq-42 St.,
+396653,192945,0,2025-03-10T18:40:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are delayed while we conduct an investigation at 74 St-Broadway.,
+396657,192945,1,2025-03-10T18:44:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are running with delays after we conducted an investigation at 74 St-Broadway.,
+396672,192954,0,2025-03-10T19:24:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are delayed while we address a door problem on a train at 69 St.,
+396674,192954,1,2025-03-10T19:26:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are running with delays after we addressed a door problem on a train at 69 St.,
+396722,192976,0,2025-03-10T21:56:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are running with delays after we requested medical help for someone at 90 St-Elmhurst Av.,
+396763,192989,0,2025-03-11T00:59:00.000,NYCT Subway,7,delays,34 St-bound 7 trains are running with delays after we moved a train that had its brakes activated near Times Sq-42 St.,
+397073,193140,0,2025-03-12T05:45:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are running with delays after track maintenance near Grand Central-42 St concluded.,
+397228,193221,0,2025-03-12T19:37:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are running with delays after we responded to passengers being disruptive at 40 St-Lowery St.,
+397296,193251,0,2025-03-12T22:30:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are running with delays after NYPD responded to passengers being disruptive on a train at 103 St-Corona Plaza.,
+397472,193337,0,2025-03-13T14:06:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we request NYPD assistance with someone being disruptive at Grand Central-42 St.,
+397473,193337,1,2025-03-13T14:10:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we requested NYPD assistance with someone being disruptive at Grand Central-42 St.,
+397523,193357,0,2025-03-13T18:35:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while emergency teams respond to someone who was struck by a train at 103 St-Corona Plaza.,
+397541,193357,3,2025-03-13T20:03:00.000,NYCT Subway,7,delays,7 trains are running with severe delays in both directions after emergency teams responded to someone who was struck by a train at 103 St-Corona Plaza.,"Service Changes:
+Hudson Yards-bound 7 trains are running express from Flushing-Main St to 74 St-Broadway.
+There is no Flushing-bound 7X service at this time.
+
+For service to/from bypassed stations, take a Flushing-bound train."
+397546,193357,4,2025-03-13T20:07:00.000,NYCT Subway,7,delays,7 trains are running with severe delays in both directions after emergency teams responded to someone who was struck by a train at 103 St-Corona Plaza.,7/7X have resumed making scheduled stops in Queens.
+397554,193357,5,2025-03-13T20:27:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after emergency teams responded to someone who was struck by a train at 103 St-Corona Plaza.,
+397638,193402,0,2025-03-14T02:25:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while we request EMS/NYPD for people being disruptive on a train at 34 St-Hudson Yards.,
+397639,193402,1,2025-03-14T02:37:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after EMS/NYPD responded to people being disruptive on a train at 34 St-Hudson Yards.,
+397674,193422,0,2025-03-14T08:56:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are delayed while we investigate why a train's brakes were activated near Vernon Blvd-Jackson Av.,
+397677,193422,1,2025-03-14T09:18:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while we investigate why a train's brakes were activated near Vernon Blvd-Jackson Av.,
+397679,193422,2,2025-03-14T09:26:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while we investigate why a train's brakes were activated near Vernon Blvd-Jackson Av.,"Boarding Change:
+
+34 St-Hudson Yards-bound 7 trains will arrive/depart from the Flushing-Main St-bound track at Hunters Point Av and Vernon Blvd-Jackson Av."
+397682,193422,3,2025-03-14T09:28:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we moved a train that had its brakes activated near Vernon Blvd-Jackson Av.,
+397695,193431,0,2025-03-14T10:14:00.000,NYCT Subway,7,delays,Hudson Yards-bound 7 trains are running with delays after an investigation at Vernon Blvd-Jackson Av.,
+397704,193434,0,2025-03-14T10:32:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while we request EMS assistance for someone on a train at Flushing-Main St.,
+397750,193447,2,2025-03-14T12:42:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are running with delays following an investigation at 111 St.,34 St-Hudson Yards-bound 7 trains have resumed regular service from Mets-Willets Point to 74 St-Broadway.
+397751,193447,3,2025-03-14T12:43:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are running with delays following an investigation at 111 St.,34 St-Hudson Yards-bound 7 trains have resumed regular service from Mets-Willets Point to 74 St-Broadway.
+397759,193453,0,2025-03-14T13:56:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are running with delays while we investigate a mechanical problem on a train at 74 St-Broadway.,
+397762,193453,1,2025-03-14T14:08:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are running with delays after we investigated a mechanical problem on a train at 74 St-Broadway.,
+397767,193453,2,2025-03-14T14:46:00.000,NYCT Subway,7,delays,"7 trains are running with delays in both directions.
+
+We investigated a mechanical problem on a train at 74 St-Broadway.
+We conducted an investigation at 111 St.",
+397883,193505,0,2025-03-15T00:14:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are delayed while we address a door problem on a train at Mets-Willets Point.,
+397884,193505,1,2025-03-15T00:18:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are running with delays after we addressed a door problem on a train at Mets-Willets Point.,
+397983,193553,0,2025-03-15T14:49:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while we conduct track maintenance near Mets-Willets Point.,
+398324,193741,0,2025-03-17T12:32:00.000,NYCT Subway,7,delays,7 trains are delayed entering/leaving Flushing-Main St while we remove a train with a mechanical problem from service at that station.,
+398380,193763,0,2025-03-17T17:03:00.000,NYCT Subway,7,delays,34 St-Hudson Yards bound 7 trains are running with delays after we requested EMS assistance with someone in need on a train at Times Sq-42 St.,
+398492,193815,0,2025-03-18T05:28:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we addressed a signal malfunction near 34 St-Hudson Yards.,
+398500,193820,0,2025-03-18T06:29:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while emergency teams respond to someone who was struck by a train at 111 St.,
+398512,193820,3,2025-03-18T08:28:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after emergency teams responded to someone who was struck by a train at 111 St.,7 trains have resumed making scheduled stops in both directions.
+398619,193871,0,2025-03-18T16:09:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are delayed while we investigate what caused a train's brakes to activate near Vernon Blvd-Jackson Av.,
+398625,193871,1,2025-03-18T16:29:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are running with delays after we removed a train that had its brakes activated near Vernon Blvd-Jackson Av from service.,
+398662,193888,0,2025-03-18T20:02:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are delayed while we get medical help for someone at Hunters Point Av.,
+398663,193888,1,2025-03-18T20:06:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are running with delays after we removed a train from service and got medical help for someone at Hunters Point Av.,
+398834,193973,0,2025-03-19T09:59:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while we troubleshoot a technical issue with our signaling system.,"For alternate service in Queens, take E/F/M/N/R trains."
+398839,193973,1,2025-03-19T10:12:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we addressed a technical issue with our signaling system.,
+398888,194002,0,2025-03-19T13:15:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are running with delays after we addressed a technical issue with our signaling system earlier.,
+398943,194026,0,2025-03-19T18:19:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we investigate why a train's brakes activated near Grand Central-42 St.,"The last stop on some 34 St-bound 7 trains will be Hunters Point Av or Queensboro Plaza.
+Listen for train crew announcements to hear how your train will run.
+
+For service between Queens and Manhattan, use E/F/M/N/R/W trains."
+398953,194026,1,2025-03-19T18:49:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we moved a train that had its brakes activated near Grand Central-42 St.,
+398985,194047,0,2025-03-19T21:53:00.000,NYCT Subway,7,delays,Main St-bound 7 trains are delayed while NYPD conducts an investigation at Junction Blvd.,
+398987,194049,0,2025-03-19T21:55:00.000,NYCT Subway,7,delays,34 St-bound 7 trains are running at slower speeds near Grand Central-42 St.,"We are addressing a signal problem near Grand Central-42 St. 
+Please allow additional travel time."
+398988,194047,1,2025-03-19T21:56:00.000,NYCT Subway,7,delays,Main St-bound 7 trains are running with delays after NYPD conducted an investigation at Junction Blvd.,
+399004,194049,1,2025-03-19T23:33:00.000,NYCT Subway,7,delays,34 St-bound 7 trains are running with delays after we addressed a signal problem near Grand Central-42 St.,
+399071,194085,0,2025-03-20T05:41:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while we perform signal maintenance along the line.,
+399089,194085,1,2025-03-20T08:39:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we performed signal maintenance along the line.,
+399173,194130,0,2025-03-20T12:43:00.000,NYCT Subway,7,delays,Main St-bound 7 trains are delayed while we request NYPD assistance for someone being disruptive at 52 St.,
+399184,194130,1,2025-03-20T13:15:00.000,NYCT Subway,7,delays,Main St-bound 7 trains are running with delays after we requested NYPD assistance for someone being disruptive at 52 St.,
+399225,194154,0,2025-03-20T16:02:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while we perform track maintenance between Court Sq and Hunters Point Av.,
+399264,194170,0,2025-03-20T19:25:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we address a switch  malfunction at 34 St-Hudson Yards.,"34 St-Hudson Yards-bound 7 trains will end at Times Sq-42 St, Hunters Point Av or Queensboro Plaza."
+399279,194170,2,2025-03-20T20:30:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we addressed a switch malfunction at 34 St-Hudson Yards.,7 service has resumed between Times Sq-42 St and 34 St-Hudson Yards.
+399520,194303,0,2025-03-21T20:07:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are delayed while we address a door problem on a train at 61 St-Woodside.,
+399521,194303,1,2025-03-21T20:11:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are running with delays after we addressed a door problem on a train at 61 St-Woodside.,
+399609,194329,0,2025-03-22T02:50:00.000,NYCT Subway,7,delays,Flushing-bound 7 trains are running with delays after we moved a work train in Queens.,
+399622,194335,0,2025-03-22T08:04:00.000,NYCT Subway,7,delays,7 trains are delayed entering/leaving Flushing-Main St while we perform track maintenance at that station.,
+399623,194335,1,2025-03-22T08:44:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we performed track maintenance at Flushing-Main St.,
+399678,194360,0,2025-03-22T16:54:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are delayed while we request EMS assistance for someone on a train at 61 St-Woodside.,
+399681,194360,1,2025-03-22T17:06:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are running with delays after EMS assisted  someone on a train at 61 St-Woodside.,
+399692,194362,0,2025-03-22T17:59:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we request EMS assistance for someone in need of medical attention at 5 Av.,
+399696,194362,1,2025-03-22T18:08:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we requested EMS assistance for someone in need of medical attention at 5 Av.,
+400373,194734,0,2025-03-25T15:47:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while we addres a signal problem near 74 St-Broadway.,
+400383,194734,1,2025-03-25T16:15:00.000,NYCT Subway,7,severe-delays,"7 trains are running with severe delays in both directions while we address a signal problem near 74 St-Broadway.
+
+Avoid 7 trains and take LIRR or E/M.","Travel Alternatives
+
+LIRR is cross-honoring MetroCard and OMNY users between Jamaica and Penn Station/Grand Central.
+
+As an alternative for 7 service in Queens, consider using local bus service."
+400386,194734,2,2025-03-25T16:34:00.000,NYCT Subway,7,severe-delays,7 trains are running with severe delays in both directions after we addressed a signal problem near 74 St-Broadway.,"While we bring service back on schedule, consider taking E/M trains and using local bus service in Queens."
+400390,194734,3,2025-03-25T16:52:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we addressed a signal problem near 74 St-Broadway.,"While we bring service back on schedule, consider taking E/F/M/N/W trains and using local bus service in Queens."
+400420,194756,0,2025-03-25T19:19:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are delayed while we respond to passengers being disruptive on a train at 111 St.,
+400421,194756,1,2025-03-25T19:20:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are running with delays after NYPD responded to passengers being disruptive on a train at 111 St.,
+400426,194759,0,2025-03-25T19:56:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are delayed while we address a door problem on a train at 69 St.,
+400429,194759,1,2025-03-25T20:02:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are running with delays after we addressed a door problem on a train at 69 St.,
+400441,194766,0,2025-03-25T21:39:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while we request NYPD assistance for someone being disruptive on a train at 34 St-Hudson Yards.,
+400442,194766,1,2025-03-25T21:46:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions while we request NYPD assistance for someone being disruptive on a train at 34 St-Hudson Yards.,"Some 34 St-Hudson Yards-bound 7 trains will end at Hunters Point Av.
+Listen to announcements to hear how your train will run."
+400445,194766,2,2025-03-25T22:11:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we requested NYPD assistance for someone being disruptive on a train at 34 St-Hudson Yards.,34 St-Hudson Yards-bound 7 trains have resumed making scheduled stops.
+400529,194806,0,2025-03-26T09:29:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are delayed while we address a mechanical problem on a work train at 33 St-Rawson St.,"Some 34 St-Hudson Yards-bound 7 trains will end at 74 St-Broadway.
+
+Listen to announcements to hear how your train will operate."
+400533,194806,1,2025-03-26T09:40:00.000,NYCT Subway,7,delays,Flushing-Main St-bound 7 trains are delayed while we address a mechanical problem on a work train at 33 St-Rawson St.,"Some 34 St-Hudson Yards-bound 7 trains will end at 74 St-Broadway.
+
+Listen to announcements to hear how your train will operate.
+
+LIRR is cross-honoring MetroCard holders and OMNY users at no additional cost between 34 St-Penn Station/Grand Central-42 St and Flushing-Main St, including 61 St-Woodside ."
+400537,194806,3,2025-03-26T09:53:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we addressed a mechanical problem on a work train at 33 St-Rawson St.,
+400740,194913,0,2025-03-27T00:24:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we investigate why a train's brakes activated near Flushing-Main St.,
+400741,194913,1,2025-03-27T00:28:00.000,NYCT Subway,7,delays,"There is no 7 train service at Flushing-Main St.
+The last stop on Main St-bound 7 trains will be Mets-Willets Point.","What's Happening?
+We are investigating why a train's brakes activated near Flushing-Main St.
+
+For service between Flushing-Main St and Mets-Willets Point use the Q48 bus.
+
+Expect delays in 7 trains in both directions.
+Please allow additional travel time."
+400743,194913,3,2025-03-27T00:42:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after we moved a train that had its brakes activated near Flushing-Main St.,7 trains have resumed making regularly scheduled stops in Queens.
+400811,194948,0,2025-03-27T08:57:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions after we moved a train that had its brakes activated at Grand Central-42 St.,
+400892,194988,0,2025-03-27T15:34:00.000,NYCT Subway,7,delays,7 trains are delayed in both directions while we request EMS assistance for someone on a train at 34 St-Hudson Yards.,
+400902,194988,3,2025-03-27T16:02:00.000,NYCT Subway,7,delays,7 trains are running with delays in both directions after EMS assisted someone at Grand Central-42 St.,7 trains have resumed service between Hunters Point Av and 34 St-Hudson Yards in both directions.
+401125,195096,0,2025-03-28T10:27:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are delayed while we remove a train from service at Flushing-Main St.,
+401130,195098,1,2025-03-28T11:02:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are running with delays after NYPD conducted an investigation on a train at 90 St-Elmhurst Av.,34 St-Hudson Yards-bound 7 trains  have resumed making local stops from Mets-Willets Point to 74 St-Broadway.
+401161,195115,0,2025-03-28T12:39:00.000,NYCT Subway,7,delays,Hudson Yards-bound 7 trains are delayed while we request NYPD for someone being disruptive on a train at 40 St-Lowery St.,
+401166,195115,1,2025-03-28T12:48:00.000,NYCT Subway,7,delays,Hudson Yards-bound 7 trains are running with delays after we requested NYPD for someone being disruptive on a train at 40 St-Lowery St.,
+401174,195120,0,2025-03-28T13:05:00.000,NYCT Subway,7,delays,Flushing-bound 7 trains are running with delays after we addressed a mechanical problem on a train at Mets-Willets Point.,
+401489,195274,0,2025-03-29T18:46:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are delayed while we request EMS for someone in need of medical assistance on a train at 33 St-Rawson St.,
+401490,195274,1,2025-03-29T18:48:00.000,NYCT Subway,7,delays,34 St-Hudson Yards-bound 7 trains are running with delays after we requested EMS for someone in need of medical assistance on a train at 33 St-Rawson St.,

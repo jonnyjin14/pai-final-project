@@ -1,0 +1,13 @@
+export type Day = { date: string; PRCP: number; SNOW: number; delay_count: number; rain: number; delay: number };
+export type TestedDay = Day & { weather_prediction: number; baseline_prediction: number };
+export type Parameters = { rain: number; dry: number; baseline: number };
+export type Model = 'weather' | 'baseline';
+export type Counts = { n: number; k: number };
+export type Summary = { total: Counts; rain: Counts; dry: Counts; events: number; snowDays: number };
+export type CalibrationPoint = { rain: boolean; n: number; predicted: number; observed: number; gap: number };
+export function logLikelihood(p: number, k: number, n: number): number;
+export function slope(p: number, k: number, n: number): number;
+export function prediction(parameters: Parameters, model: Model, rain: boolean | number): number;
+export function summarize(rows: Day[]): Summary;
+export function evaluate(rows: Day[], parameters: Parameters, model: Model): { ln: number; score: number; accuracy: number };
+export function calibration(rows: Day[], parameters: Parameters): CalibrationPoint[];
